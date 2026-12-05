@@ -396,7 +396,3 @@ Concluo esse percurso com uma base mais ampla em desenvolvimento de software e c
 * **LinkedIn:** [Caio César Santos](https://www.linkedin.com/in/caio-c%C3%A9sar-santos-79976636a/)
 * **E-mail:** [caiocesar.santos1511@gmail.com](mailto:caiocesar.santos1511@gmail.com)
 * **Portfólio pessoal:** [portfolio-caiocesar.vercel.app](https://portfolio-caiocesar.vercel.app)
-
----
-
-*Nota: Documento elaborado com base nas documentações públicas dos repositórios dos projetos e no meu histórico de commits. As descrições de funcionalidades apresentam o trabalho coletivo; as seções de contribuições pessoais destacam atividades identificadas no histórico de código e no contexto de desenvolvimento compartilhado.*
