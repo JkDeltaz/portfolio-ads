@@ -1,6 +1,6 @@
 # Portfólio Acadêmico — Caio César Santos
 
-<!-- Substitua o caminho abaixo pela sua fotografia oficial --> ![Caio César Santos](./imagens/minha-foto.jpg)
+![Caio César Santos](./imagens/minha-foto.jpg)
 
 **Curso:** Análise e Desenvolvimento de Sistemas (ADS)\
 **Instituição:** Faculdade de Tecnologia de São José dos Campos — Fatec Prof. Jessen Vidal\
